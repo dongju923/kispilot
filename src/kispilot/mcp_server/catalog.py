@@ -36,7 +36,7 @@ COMMON = {
     "price_inquire_price", "price_inquire_daily_price", "price_inquire_investor", "price_inquire_asking_price",
     "order_inquire_balance", "order_inquire_psbl_order", "order_inquire_daily_ccld", "chart_bars", "indicator_values",
     "stock_news", "batch_query", "market_session", "backtest_run", "ranking_anal_volume_rank", "ranking_anal_fluctuation",
-    "sector_inquire_index_price", "info_financial_ratio",
+    "sector_inquire_index_price",
 }
 
 # 검색에만 쓰는 낱말 (설명에 그 낱말이 없어 놓치기 쉬운 것)
@@ -53,14 +53,14 @@ ALIASES = {
 # 이름 앞부분 → 분류 (kis_find 의 전체 목록용). 위에서부터 먼저 맞는 것.
 CATEGORIES = [
     ("search_", "검색"), ("price_anal_", "시세 분석·수급"), ("price_", "시세"), ("ranking_anal_", "순위"),
-    ("sector_", "업종·지수·뉴스 원본"), ("info_", "재무·기업정보"), ("account_", "계좌"), ("order_inquire_", "주문 조회"),
+    ("sector_", "업종·지수·뉴스 원본"), ("info_", "기업정보"), ("account_", "계좌"), ("order_inquire_", "주문 조회"),
     ("order_", "주문"), ("futureoption_", "선물·옵션"), ("fo_", "선물·옵션"), ("backtest_", "백테스트"),
     ("indicator_", "차트·지표"), ("chart_", "차트·지표"), ("yf_", "차트·지표"), ("stock_news", "뉴스"),
     ("batch_query", "여러 종목 한 번에"), ("market_session", "장 구간"),
 ]
 
 INSTRUCTIONS = """
-[경량 도구 모드 (catalog)] 도구 목록에는 일부만 보인다. 나머지 100여 개는 이렇게 쓴다:
+[경량 도구 모드 (catalog)] 도구 목록에는 일부만 보인다. 나머지 90여 개는 이렇게 쓴다:
   1) kis_find(query) 로 도구를 찾는다 (예: "현재가", "외국인 순매수", "거래량 순위", "백테스트"). 검색어 없이 부르면 분류별 전체 이름.
   2) 처음 쓰는 도구는 kis_spec(names=[...]) 로 인자를 확인한다 (한 번에 여러 개 가능).
   3) kis_call(name, args) 로 실행한다. 이 안내와 도구 설명에 나오는 도구 이름(예: price_inquire_price, batch_query,

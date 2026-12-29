@@ -150,7 +150,7 @@ def _surface_errors(fn):
     return wrapper
 
 
-# KIS 초당 호출 한도(실전 20/s, 모의 1/s)를 넘지 않도록 도구 호출 시작 간격을 벌린다.
+# KIS 초당 호출 한도(실전 18/s, 모의 1/s)를 넘지 않도록 도구 호출 시작 간격을 벌린다.
 # (함수 내부의 연속조회 페이지 호출까지는 제어하지 않는다.)
 # 그래도 한도 초과(EGW00201)가 나면 _back_off 로 모든 스레드의 다음 호출을 함께 미루고,
 # 잠시 간격을 넓혀서 batch_query 처럼 동시에 몰린 호출이 다시 한꺼번에 부딪히지 않게 한다.
@@ -498,7 +498,7 @@ def batch_query(
 
     Args:
         tool: 종목코드 인자가 있는 조회 도구 이름. 예: price_inquire_investor, price_inquire_price,
-            price_inquire_daily_price, info_financial_ratio, indicator_values, chart_bars.
+            price_inquire_daily_price, indicator_values, chart_bars.
         codes: 종목코드 목록 (최대 50개).
         args: 종목코드 말고 그 도구에 넘길 나머지 인자 (모든 종목에 똑같이 적용).
         rows: 종목마다 남길 줄 수. 생략하면 그 도구의 기본(일자별 목록은 최근 7줄), 0 이면 전부.

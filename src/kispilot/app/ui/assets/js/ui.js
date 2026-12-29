@@ -110,7 +110,7 @@
     return `<button type="button" class="icon-btn${ghost ? ' ghost' : ''}" data-watch="${esc(code)}" aria-pressed="${on}" aria-label="${esc(name || code)} 관심종목">${on ? STAR : STAR_O}</button>`;
   };
 
-  /* 종목 헤더. compact=true 면 한 줄 요약형(수급·재무 탭) */
+  /* 종목 헤더. compact=true 면 한 줄 요약형(수급·기업정보 탭) */
   function stockHeader(el, s, { compact = false, api = 'inquire_price', stats, tradeHref } = {}) {
     if (!el) return;
     const c = cls(s.diff);

@@ -130,7 +130,7 @@ def _fail(message: str, status: int = 400, code: str = "BAD_REQUEST", data: Any 
     return JSONResponse(body, status_code=status)
 
 
-# KIS 초당 호출 한도(실전 20/s, 모의 1/s)를 넘지 않도록 요청 시작 간격을 벌린다.
+# KIS 초당 호출 한도(실전 18/s, 모의 1/s)를 넘지 않도록 요청 시작 간격을 벌린다.
 # (함수 내부의 연속조회 페이지 호출까지는 제어하지 않는다.)
 _MIN_INTERVAL = {"real": 0.06, "paper": 1.05}  # 모의투자 한도 1건/초 (여유 50ms)
 _next_slot = {"real": 0.0, "paper": 0.0}

@@ -10,7 +10,7 @@
 
 ## 할 수 있는 것
 
-- **조회** — 시세·호가·체결, 투자자·수급, 재무, 순위, 업종·지수, ETF, 계좌 잔고·손익 (KIS API 80여 개)
+- **조회** — 시세·호가·체결, 투자자·수급, 순위, 업종·지수, ETF, 계좌 잔고·손익 (KIS API 70여 개)
 - **선물·옵션** — KOSPI200 선물·옵션(미니·위클리 포함) 주간·야간 전광판, 실시간 호가·체결, 차트
 - **주문** — 현금·신용·예약 주문, 정정·취소 (에이전트는 모의투자가 기본, 실전은 2단계 확인)
 - **차트** — 1분~년봉, 이동평균·볼린저·일목균형표 등 지표, 보조 차트 30여 종
@@ -42,8 +42,8 @@
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/stock-flow.png"><img src="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/stock-flow.png" alt="종목 분석 · 투자자 · 수급"></a><br><sub><b>종목 분석 · 투자자 · 수급</b> — 투자자별 매매동향, 회원사, 프로그램 매매, 공매도</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/stock-finance.png"><img src="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/stock-finance.png" alt="종목 분석 · 재무 · 기업정보"></a><br><sub><b>종목 분석 · 재무 · 기업정보</b> — 기업 정보, 재무제표, 투자 지표</sub></td>
     <td width="50%" valign="top"><a href="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/futures-options.png"><img src="https://raw.githubusercontent.com/dongju923/kispilot/main/docs/images/ui/futures-options.png" alt="선물 / 옵션"></a><br><sub><b>선물 / 옵션</b> — KOSPI200 선물 · 옵션 전광판(주간 · 야간), 호가 · 차트</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
