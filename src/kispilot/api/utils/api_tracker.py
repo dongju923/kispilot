@@ -3,8 +3,8 @@
 http_session 의 response hook 이 매 호출마다 record(mode) 를 호출하면,
 sliding-window 기반으로 최근 1초 호출 수를 mode 별로 집계한다.
 
-용도: 대시보드 상단에 실전/모의 초당 호출 수를 표시해 KIS 한도(real 20/s,
-paper 2/s) 압박 여부를 한눈에 보이게 함.
+용도: 대시보드 상단에 실전/모의 초당 호출 수를 표시해 KIS 한도(real 18/s,
+paper 1/s) 압박 여부를 한눈에 보이게 함.
 """
 from __future__ import annotations
 

@@ -35,11 +35,11 @@ kispilot install codex            # OpenAI Codex (CLI · IDE 확장)
 ChatGPT·Gemini 웹처럼 브라우저에서 쓰는 서비스는 내 PC 의 프로그램을 실행할 수 없어서 지금은 연결되지 않습니다
 (인터넷에 공개된 원격 MCP 서버가 필요합니다).
 
-## MCP 도구 (104개)
+## MCP 도구 (97개)
 
 | 묶음 | 도구 |
 |---|---|
-| 시세·분석·순위·업종·재무·계좌 | KIS API 조회 도구 (`price_*`, `price_anal_*`, `ranking_anal_*`, `sector_*`, `info_*`, `account_*`, `order_inquire_*`) |
+| 시세·분석·순위·업종·기업정보·계좌 | KIS API 조회 도구 (`price_*`, `price_anal_*`, `ranking_anal_*`, `sector_*`, `info_*`, `account_*`, `order_inquire_*`) |
 | 주문 | `order_buy_cash` 등 (모의투자 기본), 실전 주문 확인 `order_confirm` · 취소 `order_discard`, 지금 장 구간·호가 유형 `market_session` (선물·옵션 주간/야간 포함) |
 | 검색 | `search_stock_code`, `search_sector_code` |
 | 여러 종목 한 번에 | `batch_query` — 조회 도구 하나를 최대 50종목에 돌려 표 하나로 (예: 거래대금 상위 30종목의 최근 3일 외국인 순매수) |
@@ -71,7 +71,7 @@ MCP 클라이언트는 연결할 때 모든 도구의 이름·설명·입력 스
 
 | 값 | 보이는 도구 | 처음 싣는 정의 (도구 설명 + 서버 안내) |
 |---|---|---|
-| `full` | 104개 전부 | 약 14만 자 (GPT-4o 토크나이저 기준 약 5.9만 토큰) |
+| `full` | 97개 전부 | 약 14만 자 (GPT-4o 토크나이저 기준 약 5.9만 토큰) |
 | `catalog` (등록 기본값) | 10개 — `kis_find` · `kis_spec` · `kis_call`, `search_stock_code`, 주문 6개 (`order_buy_cash` · `order_sell_cash` · `order_revise_order` · `order_cancel_order` · `order_confirm` · `order_discard`) | 약 1.3만 자 (약 5.4천 토큰) |
 
 catalog 모드에서 나머지 도구는 이렇게 씁니다. 에이전트가 알아서 따릅니다 (서버 안내에 적혀 있음).
@@ -94,7 +94,7 @@ Claude Desktop 은 입력창의 `+` 메뉴, Claude Code 는 `/kispilot:<이름>`
 | 프롬프트 | 하는 일 |
 |---|---|
 | 오늘 시장 브리핑 (`market_briefing`) | 지수 · 투자자 수급 · 강한/약한 업종 · 등락률/거래량 상위 · 주요 뉴스 |
-| 종목 종합 분석 (`stock_analysis`) | 시세 · 추세(이동평균·RSI·MACD·볼린저) · 수급 · 재무 · 긍정/위험 신호 |
+| 종목 종합 분석 (`stock_analysis`) | 시세 · 추세(이동평균·RSI·MACD·볼린저) · 수급 · 긍정/위험 신호 |
 | 백테스트 마법사 (`backtest_wizard`) | 전략 선택 → 실행 → 지수 대비 해석 → 파라미터 비교 → 저장 |
 | 전략 만들기 (`strategy_builder`) | 말로 설명한 아이디어 → 커스텀 전략 JSON → 검증 → 백테스트 → 저장 |
 | 주문 도우미 (`order_assistant`) | 장 구간 확인 → 시세·주문 가능 수량 → 주문 내용 확인 → (실전) 2단계 승인 |

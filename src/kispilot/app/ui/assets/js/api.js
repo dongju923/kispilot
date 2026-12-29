@@ -81,15 +81,12 @@
     const x = Number(String(v).replace(/,/g, ''));
     return Number.isFinite(x) ? x : null;
   };
-  /* 재무 API 는 제공하지 않는 항목을 99.99 로 내려준다 */
-  const nf = (v) => { const x = n(v); return x === 99.99 ? null : x; };
   const pad = (x) => String(x).padStart(2, '0');
   const ymd = (d = new Date()) => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
   const daysAgo = (k) => { const d = new Date(); d.setDate(d.getDate() - k); return ymd(d); };
   const daysAhead = (k) => daysAgo(-k);
   const md = (s) => (s && s.length >= 8 ? `${s.slice(4, 6)}/${s.slice(6, 8)}` : s || '');
   const dotDate = (s) => (s && s.length >= 8 ? `${s.slice(0, 4)}.${s.slice(4, 6)}.${s.slice(6, 8)}` : s || '—');
-  const yymm = (s) => (s && s.length >= 6 ? `${s.slice(0, 4)}.${s.slice(4, 6)}` : s || '');
   const hms = (s) => (s && s.length >= 6 ? `${s.slice(0, 2)}:${s.slice(2, 4)}:${s.slice(4, 6)}` : s || '');
   const hm = (s) => (s && s.length >= 4 ? `${s.slice(0, 2)}:${s.slice(2, 4)}` : s || '');
   const list = (v) => (Array.isArray(v) ? v : v ? [v] : []);
@@ -197,6 +194,6 @@
 
   window.ApiError = ApiError;
   window.API = { get, post, del, acct, realOnly, session, mode, isPaper, stockMeta, loadStock, currentCode, store, MODE_KEY };
-  window.KIS = { n, nf, ymd, daysAgo, daysAhead, md, dotDate, yymm, hms, hm, list, first, orderbook, stockFromPrice };
+  window.KIS = { n, ymd, daysAgo, daysAhead, md, dotDate, hms, hm, list, first, orderbook, stockFromPrice };
   window.Watch = Watch;
 })();
